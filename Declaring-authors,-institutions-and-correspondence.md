@@ -2,6 +2,8 @@ There are a couple of ways to declare authorship, corresponding author and insti
 
 # Declaring authors and institutions
 
+If you do not want to declare any authors, just remove the part of the header.
+
 If you have only one author, no institutes and do not want to declare your email adress the following header is sufficient:
 
 ```
